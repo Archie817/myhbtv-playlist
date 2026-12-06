@@ -1,0 +1,54 @@
+#!name=Gooodies 跨區順暢看 (cn)
+#!desc=純淨官方分流規則，內建 Apple TV 防斷流與直連最佳化
+
+[General]
+always-real-ip = %APPEND% *.gooodies.bid, *.cdn.hinet.net, *.ofiii.com, *.akamaized.net, *.ysp.cctv.cn
+
+[Rule]
+DOMAIN-SUFFIX,gooodies.bid,PROXY
+DOMAIN-SUFFIX,challenges.cloudflare.com,PROXY
+DOMAIN-SUFFIX,cdn.hinet.net,PROXY
+DOMAIN-SUFFIX,ofiii.com,PROXY
+DOMAIN-SUFFIX,litv.tv,PROXY
+DOMAIN-SUFFIX,ptsplus.tv,PROXY
+DOMAIN-SUFFIX,eltaott.tv,PROXY
+DOMAIN-SUFFIX,myvideo.net.tw,PROXY
+DOMAIN-SUFFIX,hop.com.tw,PROXY
+DOMAIN,fa0c43a43680425aa5f8bd53044e0e94.mediatailor.ap-southeast-1.amazonaws.com,PROXY
+DOMAIN,ofissaifreepc.akamaized.net,PROXY
+DOMAIN,kbro-cds.akamaized.net,PROXY
+DOMAIN,live-1-twm.akamaized.net,PROXY
+DOMAIN,tv.fltvshow.com.tw,PROXY
+DOMAIN,www.dalitv.com.tw,PROXY
+DOMAIN,5cac63a7bf69d.streamlock.net,PROXY
+DOMAIN-SUFFIX,googlevideo.com,PROXY
+DOMAIN-SUFFIX,youtube.com,PROXY
+DOMAIN-SUFFIX,youtu.be,PROXY
+DOMAIN-SUFFIX,ytimg.com,PROXY
+DOMAIN-SUFFIX,ggpht.com,PROXY
+DOMAIN-SUFFIX,googleusercontent.com,PROXY
+DOMAIN-SUFFIX,skycdp.com,PROXY
+DOMAIN-SUFFIX,amagi.tv,PROXY
+DOMAIN-SUFFIX,cbsnews.com,PROXY
+DOMAIN-SUFFIX,fast.nbcuni.com,PROXY
+DOMAIN-SUFFIX,thehlive.com,PROXY
+DOMAIN-SUFFIX,ftven.fr,PROXY
+DOMAIN-SUFFIX,franceinfo.fr,PROXY
+DOMAIN-SUFFIX,sky.com,PROXY
+DOMAIN-SUFFIX,tvb.com,PROXY
+DOMAIN-SUFFIX,i9.ee,PROXY
+DOMAIN,prd-vcache.edge-global.akamai.tvb.com,PROXY
+DOMAIN,vs-hls-push-ww-live.akamaized.net,PROXY
+DOMAIN,66e4bbba.wurl.com,PROXY
+DOMAIN,d2e1asnsl7br7b.cloudfront.net,PROXY
+DOMAIN,n24-cdn-live-ybc.ntv.co.jp,PROXY
+DOMAIN,0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com,PROXY
+DOMAIN,freqsyndlin.redbull.com,PROXY
+DOMAIN-SUFFIX,cctv.cn,DIRECT
+DOMAIN-SUFFIX,cctv.com,DIRECT
+DOMAIN-SUFFIX,cntv.cn,DIRECT
+DOMAIN-SUFFIX,citvc.com,DIRECT
+DOMAIN-SUFFIX,yangshipin.cn,DIRECT
+
+[MITM]
+hostname = %APPEND% -*.gooodies.bid, -*.cdn.hinet.net, -*.akamaized.net, -*.googlevideo.com, -*.ysp.cctv.cn
